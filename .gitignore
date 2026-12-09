@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Builds and test output
+dist/
+coverage/
+test-results/
+playwright-report/
+
+# Secrets: unobase.yaml takes them from the environment (${NAME}), never from a committed file
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editors and systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
